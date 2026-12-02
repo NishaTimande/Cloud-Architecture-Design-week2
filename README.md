@@ -3,6 +3,7 @@
 # MyShop - Realtime E-Commerce
 ## 3-Tier Cloud Architecture on AWS
 
+![Step 1 - Create Bucket](Screenshot%20(39).png)
 Region: ap-south-1 (Mumbai)
 VPC CIDR: 10.0.0.0/16
 
